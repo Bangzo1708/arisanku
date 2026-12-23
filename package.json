@@ -1,0 +1,17 @@
+{
+  "name": "arisanku",
+  "version": "0.1.0",
+  "description": "ArisanKu \u2014 rotating savings (arisan) escrow on Stellar",
+  "main": "index.js",
+  "scripts": {
+    "demo": "node scripts/demo.mjs",
+    "test": "cargo test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "type": "module"
+}
